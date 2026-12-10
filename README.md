@@ -4,4 +4,5 @@
 - NIM: 2406020
 - Kelas: A
 - Mata Kuliah: Praktikum Analisis & Desain Berorientasi Objek
-- Status: PERTEMUAN 8 CLASS DIAGRAM DESAIN: DARI KEBUTUHAN DAN SKENARIO KE MODEL DESAIN
+- Program Studi: Teknik Informatika
+- Status: PERTEMUAN 9 CLASS DIAGRAM DESAIN: DARI KEBUTUHAN DAN SKENARIO KE MODEL DESAIN
